@@ -7,7 +7,7 @@ A map is defined as a .txt file, with a prefix, and a co-ordinate system assigne
 The map named "start" will be the map loaded on a new game. So put an event that handles game-specific flags in here.
 
 Events:    
-<todo> add info on events
+todo: add info on events
 
 Debug Mode:    
 Debug mode is accessed using the key combo: control + b. This allows you to access the map editor, a new window will pop up, with a selection of tiles one can place. The keys: 1,2 and 3 swap between "modes". 1 being the main tileset, 2 being extra-priority tiles, and 3 being map events. Simply click to draw.
