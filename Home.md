@@ -1,5 +1,8 @@
 Welcome to the Nameless Pokémon Engine wiki!
 
+The "game" the engine runs usually has the following controls:
+WASD and Spacebar. Or Arrow Keys and Return. The "Escape" key is a general "go back" button. And will open the main menu in the overworld.
+
 This guide will tell you all you need to know about this engine and how to use it.
 
 Todo: make a guide on this engine and how to use it.
