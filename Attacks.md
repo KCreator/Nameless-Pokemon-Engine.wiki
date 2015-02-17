@@ -2,15 +2,15 @@ Temp:
 
 This will teach you the basic format of pokemon moves:
 
-Name - the moves name
-PP - The moves PP
-Base Power - The moves attack damage
-Accuracy - The moves accuracy
-Type - The moves type as an index
-Physical/Special/Status split - 1 = physical (attack v defense), 2 is special (special atk v special def ), 3 is "status" (No damage)
-effect - Hardcoded move effect (Unused)
+Name - the moves name    
+PP - The moves PP    
+Base Power - The moves attack damage    
+Accuracy - The moves accuracy    
+Type - The moves type as an index    
+Physical/Special/Status split - 1 = physical (attack v defense), 2 is special (special atk v special def ), 3 is "status" (No damage)    
+effect - Hardcoded move effect (Unused)    
 
-Move script - Explained below
+Move script - Explained below    
 
 //Types:
 TYPE_NORMAL 1    
